@@ -1,0 +1,684 @@
+
+/* =====================================
+   JAWA — THE SOUL OF JAVA
+===================================== */
+
+
+/* =====================================
+   JAWA — THE SOUL OF JAVA
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: #0b0907;
+    color: #eee5d7;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --gold: #c5a16b;
+    --dark: #0b0907;
+    --brown: #19120d;
+    --cream: #e9dcc4;
+}
+
+/* =====================================
+   INTRO
+===================================== */
+
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #080605;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 1s ease, visibility 1s ease;
+}
+
+.intro.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.intro p {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 7px;
+    animation: introText 1s ease both;
+}
+
+.intro h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(65px, 12vw, 130px);
+    letter-spacing: 15px;
+    color: var(--cream);
+    animation: introText 1s ease .3s both;
+}
+
+.intro span {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #9b8a72;
+    animation: introText 1s ease .6s both;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 28px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    font-size: 27px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 4px;
+}
+
+.logo span,
+footer h2 span {
+    color: var(--gold);
+}
+
+.header nav {
+    display: flex;
+    gap: 40px;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: #ddd0bc;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.header nav a:hover {
+    color: var(--gold);
+}
+
+/* =====================================
+   HERO
+===================================== */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 150px 10% 100px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("asset/a.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow,
+.section-label {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(65px, 9vw, 115px);
+    line-height: 1.08;
+    letter-spacing: 5px;
+    color: var(--cream);
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-desc {
+    max-width: 480px;
+    color: #c6b9a7;
+    font-size: 13px;
+    line-height: 2;
+    margin: 25px 0 35px;
+}
+
+.main-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    padding: 15px 22px;
+    border: 1px solid var(--gold);
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .4s;
+}
+
+.main-btn:hover {
+    background: var(--gold);
+    color: #100c08;
+}
+
+.main-btn span {
+    font-size: 18px;
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 35px;
+    left: 10%;
+    right: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: #b5a58f;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.introduction {
+    padding: 130px 20px;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, #25190e, transparent 70%),
+        #0b0907;
+}
+
+.introduction h2,
+.section-heading h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(30px, 4vw, 48px);
+    margin-bottom: 25px;
+}
+
+.introduction h2 span,
+.section-heading h2 span {
+    color: var(--gold);
+}
+
+.introduction > p:last-child {
+    max-width: 750px;
+    margin: auto;
+    color: #b9ad9c;
+    font-size: 13px;
+    line-height: 2.2;
+}
+
+/* =====================================
+   GENERAL SECTION
+===================================== */
+
+.section {
+    padding: 110px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-heading > p:last-child {
+    color: #a99c89;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* =====================================
+   TRADITION CARDS
+===================================== */
+
+.tradisi {
+    background: #100c08;
+}
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.culture-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(197,161,107,.2);
+    background: #1a130d;
+    transition: border-color .4s, transform .4s;
+}
+
+.culture-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-6px);
+}
+
+.culture-card img {
+    display: block;
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    transition: transform .8s ease;
+}
+
+.culture-card:hover img {
+    transform: scale(1.05);
+}
+
+.card-info {
+    padding: 27px 28px 30px;
+}
+
+.card-info span,
+.art-item span {
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.card-info h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 21px;
+    margin: 12px 0 15px;
+    color: var(--cream);
+}
+
+.card-info p {
+    color: #c5b9a9;
+    font-size: 11px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+.card-info p:last-child {
+    margin-bottom: 0;
+}
+
+.card-info strong {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+/* =====================================
+   TRADITIONAL ARTS
+===================================== */
+
+.seni {
+    background: #0b0907;
+}
+
+.art-list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.art-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(197,161,107,.2);
+}
+
+.art-item:nth-child(even) img {
+    order: 2;
+}
+
+.art-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.art-item img:hover {
+    transform: scale(1.025);
+}
+
+.art-item h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+    margin: 15px 0;
+    color: var(--cream);
+}
+
+.art-item p {
+    color: #b9ad9c;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* =====================================
+   PHILOSOPHY
+===================================== */
+
+.filosofi {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("asset/aaaaaa.jpg") center/cover no-repeat;
+}
+
+.filosofi-content {
+    max-width: 800px;
+}
+
+.filosofi h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(35px, 5vw, 60px);
+    line-height: 1.3;
+    margin-bottom: 30px;
+}
+
+.filosofi h2 span {
+    color: var(--gold);
+}
+
+.filosofi-content > p:not(.section-label) {
+    color: #c6b9a7;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.gold-line {
+    width: 90px;
+    height: 2px;
+    background: var(--gold);
+    margin: 35px 0;
+}
+
+.filosofi-content .quote {
+    font-family: 'Cinzel', serif;
+    font-style: italic;
+    color: var(--cream);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    padding: 65px 20px;
+    text-align: center;
+    background: #080605;
+    border-top: 1px solid rgba(197,161,107,.2);
+}
+
+footer h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
+    letter-spacing: 5px;
+}
+
+footer h2 span {
+    color: var(--gold);
+}
+
+footer p {
+    color: #a99c89;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin: 18px 0;
+}
+
+footer > span {
+    color: #716758;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(45px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes introText {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+        filter: blur(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* =====================================
+   RESPONSIVE - TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .section {
+        padding: 90px 6%;
+    }
+
+    .culture-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .culture-card img {
+        height: 230px;
+    }
+
+    .card-info {
+        padding: 22px;
+    }
+
+    .art-item {
+        gap: 30px;
+    }
+
+    .art-item h3 {
+        font-size: 27px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE - MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 22px 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .header nav {
+        gap: 13px;
+    }
+
+    .header nav a {
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 90vh;
+        padding: 130px 7% 100px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+        letter-spacing: 2px;
+    }
+
+    .hero-desc {
+        font-size: 12px;
+    }
+
+    .hero-caption {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .introduction {
+        padding: 90px 8%;
+    }
+
+    .introduction h2 {
+        font-size: 30px;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .culture-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .culture-card img {
+        height: 240px;
+    }
+
+    .card-info {
+        padding: 24px;
+    }
+
+    .card-info h3 {
+        font-size: 19px;
+    }
+
+    .art-item {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .art-item:nth-child(even) img {
+        order: 0;
+    }
+
+    .art-item img {
+        height: 240px;
+    }
+
+    .art-item h3 {
+        font-size: 26px;
+    }
+
+    .filosofi {
+        min-height: 500px;
+        padding: 70px 8%;
+    }
+
+    .filosofi h2 {
+        font-size: 35px;
+    }
+
+    .intro h1 {
+        letter-spacing: 7px;
+    }
+
+    .intro p {
+        letter-spacing: 4px;
+    }
+
+    .intro span {
+        letter-spacing: 2px;
+        text-align: center;
+    }
+
+    footer p {
+        line-height: 2;
+        letter-spacing: 2px;
+    }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
